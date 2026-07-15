@@ -41,6 +41,10 @@ Macのメニューバーに常駐する、プロンプト用の小さなメモ�
 Markdownにはタイトル・タグ・使い方メモ・プロンプト本文が保存されるため、同じフォルダをObsidianから開いて利用できます。
 旧バージョンの `prompts.json` がある場合は、初回起動時にMarkdownへ自動移行します。元のJSONは削除しません。
 
+## バックアップ
+
+`~/Library/Application Support/PromptPocket/Prompts/` フォルダをコピーすれば、登録したプロンプトをまとめてバックアップできます。破壊的な保存形式変更を行う場合は、事前にこのフォルダを退避してください。
+
 初回起動時にmacOSの確認が出た場合は、システム設定の
 「プライバシーとセキュリティ」から起動を許可してください。
 
@@ -57,3 +61,5 @@ swiftc -swift-version 5 -O -framework AppKit Sources/main.swift -o PromptPocket
 ## ライセンス
 
 [MIT License](LICENSE)
+
+開発状況と無料版・Pro版の境界は[現状と開発境界](docs/PROJECT_STATUS.md)にまとめています。

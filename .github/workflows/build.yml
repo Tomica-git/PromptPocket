@@ -1,0 +1,14 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile Prompt Pocket
+        run: swiftc -swift-version 5 -O -framework AppKit Sources/main.swift -o /tmp/PromptPocket
